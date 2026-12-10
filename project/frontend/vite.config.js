@@ -9,6 +9,8 @@ export default defineConfig({
   esbuild: { jsx: 'automatic' },
   // In development, /api requests are forwarded to the backend so the browser sees one origin.
   server: {
+    port: 5174,
+    strictPort: true,
     proxy: {
       '/api': { target: 'http://localhost:8080', changeOrigin: true },
     },

@@ -119,3 +119,6 @@ project/docs/sdlc/.lock
 
 # Generated frontend build output (Vite writes here; regenerated on each build)
 project/backend/src/main/resources/static/
+
+# Local H2 database files
+project/backend/data/
